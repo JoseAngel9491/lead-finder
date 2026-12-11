@@ -1,4 +1,4 @@
-## Lead Finder 🎯
+# Lead Finder 🎯
 
 Find 100 clients in 10 minutes.
 
