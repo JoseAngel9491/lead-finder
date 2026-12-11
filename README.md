@@ -78,7 +78,7 @@ Pro version is for commercial use. Contact for Pro License.
 
 This tool only uses PUBLIC data from Google Maps.
 
-# To stay legal:
+ To stay legal:
 - Includes unsubscribe link in every email
 - Max 50 emails / day per account
 - No private data, no scraping of personal emails
