@@ -22,32 +22,16 @@ export default function Home() {
   const [selectedBusiness, setSelectedBusiness] = useState("");
   const [sending, setSending] = useState(false);
 
-  async function handleSearch(query: string, location: string) {
+    async function handleSearch(query: string, location: string) {
     setLoading(true);
-    // For now, demo data so you can test without API keys
-    // Later we connect to /api/search
-    const demoLeads: Lead[] = [
-      {
-        name: query + " - Demo Shop 1",
-        address: location,
-        phone: "(555) 123-4567",
-        rating: 4.2,
-        reviews: 45,
-        website: null,
-      },
-      {
-        name: query + " - Demo Shop 2",
-        address: location,
-        phone: "(555) 987-6543",
-        rating: 3.8,
-        reviews: 12,
-        website: null,
-      },
-    ];
-    setTimeout(() => {
-      setLeads(demoLeads);
-      setLoading(false);
-    }, 1000);
+    try {
+      const res = await fetch(`/api/search?query=${encodeURIComponent(query)}&location=${encodeURIComponent(location)}`);
+      const data = await res.json();
+      setLeads(data.leads || []);
+    } catch (e) {
+      setLeads([]);
+    }
+    setLoading(false);
   }
 
   function handleGenerateEmail(lead: Lead) {
