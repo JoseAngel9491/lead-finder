@@ -18,18 +18,18 @@ No more 10 hours searching on Maps manually.
 
 ## 🎯 Who is it for?
 
-Marketing Agencies looking for local clients
-Freelancers who sell websites, logos, social media
-Closers / SDRs who need fresh leads every day
-Anyone who sells services to local businesses
+- Marketing Agencies looking for local clients
+- Freelancers who sell websites, logos, social media
+- Closers / SDRs who need fresh leads every day
+- Anyone who sells services to local businesses
 
 ## 🛠️ Tech Stack
 
-Frontend: Next.js + Tailwind CSS
-Database: Supabase
-Scraper: Google Places API / Apify
-AI: OpenAI / Groq (for cold emails)
-Email Sender: Resend
+- Frontend: Next.js + Tailwind CSS
+- Database: Supabase
+- Scraper: Google Places API / Apify
+- AI: OpenAI / Groq (for cold emails)
+- Email Sender: Resend
 
 ## 📦 Quick Start
 
@@ -69,8 +69,8 @@ SUPABASE_KEY=your_key_here
 
 ## 💰 Pricing
 
-Free: 20 leads / day
-Pro $29/mo: 500 leads / day + verified emails + unlimited sends
+- Free: 20 leads / day
+- Pro $29/mo: 500 leads / day + verified emails + unlimited sends
 
 Pro version is for commercial use. Contact for Pro License.
 
@@ -78,11 +78,11 @@ Pro version is for commercial use. Contact for Pro License.
 
 This tool only uses PUBLIC data from Google Maps.
 
-To stay legal:
-Includes unsubscribe link in every email
-Max 50 emails / day per account
-No private data, no scraping of personal emails
-Respect opt-outs immediately
+# To stay legal:
+- Includes unsubscribe link in every email
+- Max 50 emails / day per account
+- No private data, no scraping of personal emails
+- Respect opt-outs immediately
 
 Use responsibly. Spam is not allowed.
 
